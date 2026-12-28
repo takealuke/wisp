@@ -21,7 +21,7 @@
     "demo": "npm run build --silent && node dist/src/demo.js"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
+    "@types/node": "^26.6.12",
     "prettier": "3.9.10",
     "typescript": "^5.7.0"
   },

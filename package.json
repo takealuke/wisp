@@ -1,0 +1,33 @@
+{
+  "name": "wisp-anytype-discord",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node --env-file=.env dist/src/main.js",
+    "spaces": "node --env-file=.env dist/src/main.js spaces",
+    "test:notification": "node --env-file=.env dist/src/main.js test-notification",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "register:commands": "node --env-file=.env dist/src/main.js register-commands",
+    "check": "npm run format:check && npm run boundaries && npm run typecheck && npm test",
+    "format:check": "prettier --check src test scripts",
+    "format": "prettier --write src test scripts",
+    "boundaries": "node scripts/boundaries.mjs",
+    "typecheck": "tsc --noEmit",
+    "demo": "npm run build --silent && node dist/src/demo.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "prettier": "3.9.10",
+    "typescript": "^5.7.0"
+  },
+  "dependencies": {
+    "discord.js": "14.28.1"
+  },
+  "description": "Scheduled Discord digests of net changes in an Anytype space.",
+  "license": "MIT"
+}

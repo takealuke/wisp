@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="305" viewBox="0 0 790 305" role="img" aria-labelledby="title description">
+<title id="title">Wisp · UTC morning digest</title>
+<desc id="description">Illustration of the synthetic offline example showing three changed objects.</desc>
+<rect width="790" height="305" rx="14" fill="#1b1d25"/>
+<rect x="22" y="20" width="746" height="265" rx="8" fill="#252833"/>
+<path d="M26 24V281" stroke="#8585ff" stroke-width="6" stroke-linecap="round"/>
+<g font-family="system-ui,sans-serif" fill="#f4f5fb">
+<circle cx="60" cy="52" r="10" fill="#ffd38b"/>
+<text x="82" y="59" font-size="22" font-weight="700">UTC morning digest</text>
+<text x="49" y="94" font-size="18" font-weight="600">3 objects changed</text>
+<g fill="#c3c6d8" font-size="16">
+<text x="49" y="120">1 updated · 1 deleted · 1 new object</text>
+<text x="49" y="157" fill="#95d9ff">Atlas field guide<tspan fill="#dcdfed"> — Updated · content</tspan></text>
+<text x="49" y="186" fill="#dcdfed">Sketchbook — Deleted</text>
+<text x="49" y="215" fill="#95d9ff">Tide tables<tspan fill="#dcdfed"> — New object</tspan></text>
+<path stroke="#424658" d="M49 236H743"/>
+<text x="49" y="263" font-size="14">Wisp • Net changes since the previous digest • 7 a.m. local schedule</text>
+</g></g></svg>
